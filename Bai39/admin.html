@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý lịch hẹn - ClinicCare</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">✚ ClinicCare</a>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="booking.html">Đặt lịch</a>
+        <a href="admin.html">Quản lý</a>
+        <a href="bt39.html">Bài tập</a>
+    </nav>
+</header>
+
+<main class="admin-container">
+
+    <div class="admin-heading">
+        <span class="tag">ADMINISTRATION</span>
+        <h1>Quản lý lịch hẹn</h1>
+        <p>Theo dõi và quản lý lịch khám bệnh nhân.</p>
+    </div>
+
+    <div class="stats">
+        <div class="stat-card">
+            <p>Tổng lịch hẹn</p>
+            <h2 id="totalCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Chờ xác nhận</p>
+            <h2 id="pendingCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Đã xác nhận</p>
+            <h2 id="confirmedCount">0</h2>
+        </div>
+        <div class="stat-card">
+            <p>Đã hủy</p>
+            <h2 id="cancelledCount">0</h2>
+        </div>
+    </div>
+
+    <section class="table-section">
+
+        <h2>Danh sách lịch khám</h2>
+
+        <div class="toolbar">
+            <input type="text" id="searchInput"
+                placeholder="Tìm theo mã lịch hoặc số điện thoại...">
+
+            <select id="sortSelect">
+                <option value="asc">Ngày khám tăng dần</option>
+                <option value="desc">Ngày khám giảm dần</option>
+            </select>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Mã lịch</th>
+                        <th>Họ tên</th>
+                        <th>SĐT</th>
+                        <th>Khoa</th>
+                        <th>Ngày khám</th>
+                        <th>Giờ</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody id="appointmentList"></tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage" class="empty-message">
+            Chưa có lịch hẹn nào.
+        </p>
+
+    </section>
+
+    <section class="exercise-links">
+        <h2>Liên kết bài tập thực hành</h2>
+        <div class="exercise-grid">
+            <a href="exercises/T4.html">Bài T4</a>
+            <a href="exercises/T5.html">Bài T5</a>
+            <a href="exercises/T6.html">Bài T6</a>
+            <a href="exercises/T7.html">Bài T7</a>
+            <a href="exercises/T8.html">Bài T8</a>
+            <a href="exercises/K4.html">Bài K4</a>
+            <a href="exercises/K5.html">Bài K5</a>
+            <a href="exercises/K6.html">Bài K6</a>
+            <a href="exercises/K7.html">Bài K7</a>
+            <a href="exercises/K8.html">Bài K8</a>
+        </div>
+
+        <h3>Bài tập 37, 38, 39</h3>
+        <div class="exercise-grid">
+            <a href="Bai37.html">Bài tập 37</a>
+            <a href="Bai38.html">Bài tập 38</a>
+            <a href="bt39.html">Bài tập 39</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <h3>ClinicCare</h3>
+    <p>Hệ thống quản lý lịch khám bệnh.</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

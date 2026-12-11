@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>T5 - Đồng hồ đếm ngược</title>
+</head>
+<body>
+    <h2>Đồng hồ đếm ngược</h2>
+
+    <h1 id="timer">10</h1>
+
+    <button onclick="startCountdown()">Bắt đầu</button>
+
+    <script>
+        let time = 10;
+        let countdown;
+
+        function startCountdown() {
+            clearInterval(countdown);
+            time = 10;
+
+            document.getElementById("timer").innerHTML = time;
+
+            countdown = setInterval(function() {
+                time--;
+
+                document.getElementById("timer").innerHTML = time;
+
+                if (time <= 0) {
+                    clearInterval(countdown);
+                    alert("Đã hết thời gian!");
+                }
+            }, 1000);
+        }
+    </script>
+</body>
+</html>

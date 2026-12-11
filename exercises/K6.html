@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>K6 - Bàn phím</title>
+    <style>
+        #box {
+            width: 100px;
+            height: 100px;
+            background: blue;
+            position: absolute;
+            top: 150px;
+            left: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h2>Nhấn phím mũi tên lên / xuống</h2>
+
+    <div id="box"></div>
+
+    <script>
+        let box = document.getElementById("box");
+        let topPosition = 150;
+
+        document.addEventListener("keydown", function(e) {
+
+            if (e.key === "ArrowUp") {
+                topPosition -= 10;
+            }
+
+            if (e.key === "ArrowDown") {
+                topPosition += 10;
+            }
+
+            box.style.top = topPosition + "px";
+        });
+    </script>
+</body>
+</html>
